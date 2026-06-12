@@ -1,0 +1,163 @@
+                    The CORR Procedure
+                 2 Variables:    Konsumsi_pakan   bobot_badan
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Konsumsi_pakan        10  90.27000   3.43998  902.70000  86.20000  98.20000
+bobot_badan           10   4.94000   0.57194   49.40000   4.20000   6.30000
+   Pearson Correlation Coefficients, N = 10
+          Prob > |r| under H0: Rho=0
+          Konsumsi_pakanbobot_badan
+--------  --------  --------
+Konsumsi_pakan   1.00000   0.24295
+              .       0.4988
+bobot_badan   0.24295   1.00000
+            0.4988      .
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                           Dependent Variable: Konsumsi_pakan                                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         6.28641      6.28641      0.50    0.4988
+Error                   8       100.21459     12.52682                    
+Corrected Total         9       106.50100                                 
+
+Root MSE           3.53933    R-Square            0.0590
+Dependent Mean      90.27000    Adj R-Sq           -0.0586
+Coeff Var          3.92082
+
+                        Parameter Estimates                        
+
+Variable           DF  Estimate  Standard Error   t Value  Pr > |t|
+-----------  --------  --------  --------------  --------  --------
+Intercept           1  83.05129        10.25138      8.10    <.0001
+bobot_badan         1   1.46128         2.06277      0.71    0.4988
+
+Test of First and Second Moment Specification
+
+Test       Statistic   p Value
+---------  ---------  --------
+White         0.6186    0.7340
+White (F)     0.2308    0.7997
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  Res  (Residual)
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                        0.000000    Sum Observations            0.000001
+Std Deviation               3.336908    Variance                   11.134955
+Skewness                    1.517337    Kurtosis                    2.354320
+Uncorrected SS            100.214593    Corrected SS              100.214593
+Coeff Variation       3336907964.485947    Std Error Mean              1.055223
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean       0.000000  Std Deviation   3.336908
+Median    -1.053804  Variance       11.134955
+Mode      -3.427038  Range          11.123234
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -3.427038
+1%          -3.427038
+5%          -3.427038
+10%         -3.050102
+25% Q1      -2.057337
+50% Median  -1.053804
+75% Q3       2.211345
+90%          5.146196
+95%          7.696196
+99%          7.696196
+100% Max     7.696196
+
+          Extreme Observations          
+
+Lowest               Highest            
+--------  ---------  --------  ---------
+Value     -3.427038  Value     -0.903804
+Value     -2.673166  Value     -0.265421
+Value     -2.057337  Value      2.211345
+Value     -1.973166  Value      2.596196
+Value     -1.203804  Value      7.696196
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.85411308  0.065006043
+Kolmogorov-Smirnov  0.231698852  0.5794916
+Anderson-Darling    0.609800333      0.05
+Cramer-von Mises    0.100297722  0.592516482
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         0.000000095  0.999999926
+Sign                       -2   0.34375
+Signed Rank                -9  0.646462244
+
+
+                    Stem Leaf                     #  Boxplot
+                 -4 |5                      1   
+                 -3 |39                     2   
+                 -2 |07                     2  +
+                 -1 |07                     2  +
+                  0 |                       0  |
+                  1 |                       0  |
+                  2 |25                     2   
+                  3 |                       0   
+                  4 |                       0   
+                  5 |                       0   
+                  6 |                       0   
+                  7 |6                      1   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=Residual
+           |     +-----+
+           |     |     |
+        -3.427038-----*-----7.696196   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+    7.6962+                                        *      +++
+          |                                             ++
+          |                                          +++
+          |                                        ++
+          |                                     +++
+          |                                  +++
+          |                                *+ *
+          |                             +++
+          |                           ++
+          |                        +++  *
+          |                      ++* *
+          |                  *++*
+          |               * ++
+    -3.427+          *   +++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+

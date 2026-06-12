@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_regresi_dua_variabel",
+  "source_file": "Analisis Regresi 2 Variabel.sas",
+  "source_blob_sha": "feb6197f45fd2920fd1618ab814a03e4b2dc25e7",
+  "source_commit": "c43c1b6af0328e75b1759897cd6de08652e8d4aa",
+  "tier": "real_data",
+  "notes": "Analisis regresi dua variabel: konsumsi pakan sebagai variabel dependen, bobot badan sebagai prediktor. Mencakup PROC CORR (korelasi Pearson), PROC SGPLOT (scatter plot), PROC REG dengan uji White (SPEC), dan PROC UNIVARIATE untuk uji normalitas residu (Shapiro-Wilk, Kolmogorov-Smirnov). Data inline dari script asli, tanpa perubahan logika. PROC GPLOT dihilangkan karena sudah usang (diganti PROC SGPLOT)."
+}
